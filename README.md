@@ -27,13 +27,13 @@
 ### ⚡ About Me — Voltage, Logic & Voice
 
 > **2nd Year B.E. Electronics & Communication Engineering (ECE)**  
-> **Don Bosco Institute Of Technology, Bengaluru** · **Native of Maddur**
+> **Don Bosco Institute Of Technology (DBIT), Bengaluru** · **Native of Maddur**
 
 Hi, I'm **Lakhitha**! From my roots in **Maddur** to studying engineering in **Bengaluru**, I've always been fascinated by how invisible electrical signals turn into smart, reliable hardware.
 
-- 🔌 **What I'm Best At:** I am very strong in **core electronics** — reading complex circuit schematics, designing clean **PCB layouts**, analyzing **analog & digital circuits**, and troubleshooting hardware builds on a breadboard or oscilloscope.
-- 🗣️ **Communication & English:** I am openly fluent and confident in **English** — I love writing crisp technical documentation, explaining circuit architectures clearly, anchoring project demos, and collaborating across multidisciplinary teams.
-- 🛠️ **Hands-On Mindset:** Whether it's tuning a voltage regulator, writing firmware for **Arduino / ESP32**, or simulating logic gates before soldering a single pin, I enjoy bridging hardware precision with clear software logic.
+- 🔌 **What I'm Best At:** I am very strong in **core electronics** — reading complex circuit schematics, designing clean **PCB layouts**, analyzing **analog & digital circuits**, and troubleshooting power rails and signal paths in the lab.
+- 🗣️ **Communication & English:** I am openly fluent and confident in **English** — I love writing crisp technical documentation, explaining circuit architectures clearly, anchoring project presentations, and participating in technical debates.
+- 🛠️ **Hands-On Mindset:** Whether it's tuning a voltage regulator, writing firmware for **Arduino / ESP32**, or simulating logic gates before soldering a single pin, I enjoy bridging hardware with practical firmware.
 - 🌱 **Currently Exploring:** 2-layer PCB routing in **KiCad**, **Embedded C**, **Verilog HDL**, **Signal Processing**, and IoT sensor telemetry.
 
 ---
@@ -112,5 +112,5 @@ Hi, I'm **Lakhitha**! From my roots in **Maddur** to studying engineering in **B
 </p>
 
 <p align="center">
-  <sub>⚡ Crafted with PCB traces, clean logic &amp; curiosity · <b>DSIT Bengaluru</b> · Rooted in <b>Madhur</b> ⚡</sub>
+  <sub>⚡ Crafted with PCB traces, clean logic &amp; curiosity · <b>Don Bosco Institute Of Technology (DBIT), Bengaluru</b> · Rooted in <b>Maddur</b> ⚡</sub>
 </p>
