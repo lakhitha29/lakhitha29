@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="100%" role="img" aria-label="Lakhitha — 2nd Year ECE Student Hero Banner">
+  <title>Lakhitha — Electronics &amp; Communication Engineering Profile Banner</title>
+  <defs>
+    <!-- Dark PCB Solder-Mask Background -->
+    <linearGradient id="bn-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14"/>
+      <stop offset="50%" stop-color="#071821"/>
+      <stop offset="100%" stop-color="#041219"/>
+    </linearGradient>
+
+    <!-- Shimmer Name Gradient (Gold ENIG -> Emerald -> Cyan) -->
+    <linearGradient id="bn-name-grad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="25%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="75%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Gold Pad Gradient -->
+    <linearGradient id="bn-gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+
+    <!-- Scope Card Glass Gradient -->
+    <linearGradient id="bn-card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c1e2b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#07131c" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <!-- Scanline Sweep Gradient -->
+    <linearGradient id="bn-scan-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ambient Glow Filter -->
+    <filter id="bn-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- PCB Grid Pattern -->
+    <pattern id="bn-pcb-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0f2d3a" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="1.4" fill="#134e4a" opacity="0.7"/>
+    </pattern>
+
+    <!-- ClipPath for Scope Screen -->
+    <clipPath id="bn-scope-clip">
+      <rect x="684" y="94" width="454" height="148" rx="8"/>
+    </clipPath>
+
+    <!-- Generous ClipPath for Typing Terminal -->
+    <clipPath id="bn-term-clip">
+      <rect x="56" y="100" width="540" height="44"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .bn-font-sans { font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; }
+    .bn-font-mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+
+    @keyframes bnPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes bnScanSweep {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(500px); }
+    }
+    @keyframes bnSignalDash {
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes bnCursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes bnWaveShift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-120px); }
+    }
+    @keyframes bnRole1 {
+      0%, 20% { opacity: 1; transform: translateY(0px); }
+      24%, 96% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes bnRole2 {
+      0%, 22% { opacity: 0; transform: translateY(6px); }
+      25%, 45% { opacity: 1; transform: translateY(0px); }
+      49%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes bnRole3 {
+      0%, 47% { opacity: 0; transform: translateY(6px); }
+      50%, 70% { opacity: 1; transform: translateY(0px); }
+      74%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes bnRole4 {
+      0%, 72% { opacity: 0; transform: translateY(6px); }
+      75%, 95% { opacity: 1; transform: translateY(0px); }
+      99%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes bnOrbFloat {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.36; }
+    }
+
+    .bn-led { transform-box: fill-box; transform-origin: center; animation: bnPulse 2s ease-in-out infinite; }
+    .bn-led-delay { transform-box: fill-box; transform-origin: center; animation: bnPulse 1.4s ease-in-out 0.6s infinite; }
+    .bn-scan { animation: bnScanSweep 5.5s linear infinite; }
+    .bn-trace-flow { stroke-dasharray: 12 28; animation: bnSignalDash 2.4s linear infinite; }
+    .bn-trace-flow-slow { stroke-dasharray: 10 35; animation: bnSignalDash 3.6s linear infinite; }
+    .bn-cursor { animation: bnCursorBlink 1s steps(1) infinite; }
+    .bn-wave { animation: bnWaveShift 2.8s linear infinite; }
+    .bn-orb { animation: bnOrbFloat 6s ease-in-out infinite; }
+
+    .bn-role-1 { animation: bnRole1 14s ease-in-out infinite; }
+    .bn-role-2 { animation: bnRole2 14s ease-in-out infinite; opacity: 0; }
+    .bn-role-3 { animation: bnRole3 14s ease-in-out infinite; opacity: 0; }
+    .bn-role-4 { animation: bnRole4 14s ease-in-out infinite; opacity: 0; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bn-led, .bn-led-delay, .bn-scan, .bn-trace-flow, .bn-trace-flow-slow,
+      .bn-cursor, .bn-wave, .bn-orb, .bn-role-1, .bn-role-2, .bn-role-3, .bn-role-4 {
+        animation: none !important;
+      }
+      .bn-role-1 { opacity: 1 !important; transform: none !important; }
+      .bn-role-2, .bn-role-3, .bn-role-4 { opacity: 0 !important; }
+    }
+  ]]></style>
+
+  <!-- Base PCB Canvas -->
+  <rect width="1200" height="480" rx="18" fill="url(#bn-bg-grad)"/>
+  <rect width="1200" height="480" rx="18" fill="url(#bn-pcb-grid)"/>
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="180" cy="120" r="170" fill="#10b981" opacity="0.16" filter="url(#bn-glow)" class="bn-orb"/>
+  <circle cx="1020" cy="360" r="190" fill="#06b6d4" opacity="0.15" filter="url(#bn-glow)" class="bn-orb"/>
+
+  <!-- Background PCB Copper Traces -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top Bus Traces -->
+    <path d="M 0 58 L 160 58 L 195 92 L 420 92" stroke="#0d4a43" stroke-width="2.5"/>
+    <path d="M 0 58 L 160 58 L 195 92 L 420 92" stroke="#34d399" stroke-width="2" class="bn-trace-flow" opacity="0.85"/>
+
+    <path d="M 0 70 L 148 70 L 185 106 L 380 106" stroke="#0c3b4a" stroke-width="2"/>
+    <path d="M 0 70 L 148 70 L 185 106 L 380 106" stroke="#22d3ee" stroke-width="1.6" class="bn-trace-flow-slow" opacity="0.7"/>
+
+    <!-- Bottom Bus Traces -->
+    <path d="M 40 436 L 260 436 L 296 402 L 580 402 L 620 442 L 1200 442" stroke="#0d4a43" stroke-width="2.5"/>
+    <path d="M 40 436 L 260 436 L 296 402 L 580 402 L 620 442 L 1200 442" stroke="#fbbf24" stroke-width="2" class="bn-trace-flow-slow" opacity="0.8"/>
+
+    <path d="M 760 456 L 940 456 L 970 426 L 1200 426" stroke="#0c3b4a" stroke-width="2"/>
+    <path d="M 760 456 L 940 456 L 970 426 L 1200 426" stroke="#22d3ee" stroke-width="1.8" class="bn-trace-flow" opacity="0.8"/>
+
+    <!-- Right Edge Via Traces -->
+    <path d="M 605 220 L 658 220" stroke="#134e4a" stroke-width="2.5"/>
+    <path d="M 605 220 L 658 220" stroke="#34d399" stroke-width="2" class="bn-trace-flow"/>
+    <path d="M 605 236 L 658 236" stroke="#0c3b4a" stroke-width="2"/>
+    <path d="M 605 236 L 658 236" stroke="#22d3ee" stroke-width="1.8" class="bn-trace-flow-slow"/>
+  </g>
+
+  <!-- Gold ENIG Solder Pads & Mounting Holes -->
+  <g>
+    <!-- Corner Mounting Holes -->
+    <g transform="translate(24,24)">
+      <circle r="8" fill="url(#bn-gold-grad)"/>
+      <circle r="4" fill="#050b14"/>
+    </g>
+    <g transform="translate(1176,24)">
+      <circle r="8" fill="url(#bn-gold-grad)"/>
+      <circle r="4" fill="#050b14"/>
+    </g>
+    <g transform="translate(24,456)">
+      <circle r="8" fill="url(#bn-gold-grad)"/>
+      <circle r="4" fill="#050b14"/>
+    </g>
+    <g transform="translate(1176,456)">
+      <circle r="8" fill="url(#bn-gold-grad)"/>
+      <circle r="4" fill="#050b14"/>
+    </g>
+
+    <!-- Via Nodes -->
+    <circle cx="420" cy="92" r="4.5" fill="url(#bn-gold-grad)"/>
+    <circle cx="420" cy="92" r="2" fill="#050b14"/>
+    <circle cx="380" cy="106" r="4" fill="url(#bn-gold-grad)"/>
+    <circle cx="380" cy="106" r="1.8" fill="#050b14"/>
+    <circle cx="40" cy="436" r="4.5" fill="url(#bn-gold-grad)"/>
+    <circle cx="40" cy="436" r="2" fill="#050b14"/>
+    <circle cx="760" cy="456" r="4.5" fill="url(#bn-gold-grad)"/>
+    <circle cx="760" cy="456" r="2" fill="#050b14"/>
+  </g>
+
+  <!-- PCB Silkscreen Border -->
+  <rect x="8" y="8" width="1184" height="464" rx="14" fill="none" stroke="#164e63" stroke-width="1.4" opacity="0.8"/>
+
+  <!-- Top Left Hardware Window / Board Status Bar -->
+  <g transform="translate(56, 46)">
+    <!-- Status LEDs -->
+    <circle cx="8" cy="10" r="5" fill="#10b981" class="bn-led" filter="url(#bn-glow)"/>
+    <circle cx="26" cy="10" r="5" fill="#fbbf24" class="bn-led-delay"/>
+    <circle cx="44" cy="10" r="5" fill="#22d3ee" class="bn-led"/>
+    <text x="62" y="14" fill="#64748b" font-size="11" class="bn-font-mono" letter-spacing="1.2">PCB_REV_2.0 // ECE_LAB_NODE</text>
+
+    <!-- Active Pill -->
+    <g transform="translate(305, -3)">
+      <rect x="0" y="0" width="218" height="26" rx="13" fill="#062e26" stroke="#10b981" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#34d399" class="bn-led"/>
+      <text x="27" y="17" fill="#6ee7b7" font-size="11.5" font-weight="600" class="bn-font-mono">OPEN TO HARDWARE COLLABS</text>
+    </g>
+  </g>
+
+  <!-- Terminal Prompt -->
+  <g clip-path="url(#bn-term-clip)">
+    <text x="56" y="128" fill="#22d3ee" font-size="15" class="bn-font-mono">
+      <tspan fill="#34d399" font-weight="700">ece@dsit</tspan><tspan fill="#64748b">:</tspan><tspan fill="#fbbf24">~/workbench</tspan><tspan fill="#94a3b8">$ ./probe --id lakhitha29</tspan>
+    </text>
+  </g>
+
+  <!-- Hero Name with Shimmer Gradient -->
+  <text x="54" y="206" font-size="68" font-weight="800" fill="url(#bn-name-grad)" class="bn-font-sans" letter-spacing="-1">
+    Lakhitha
+  </text>
+
+  <!-- Silkscreen IC Designator Tag beside Name -->
+  <g transform="translate(342, 166)">
+    <rect x="0" y="0" width="136" height="28" rx="6" fill="#0a2530" stroke="#fbbf24" stroke-width="1"/>
+    <text x="12" y="18.5" fill="#fde047" font-size="12.5" font-weight="700" class="bn-font-mono">IC: ECE-2ND-YR</text>
+  </g>
+
+  <!-- Cycling Role Headlines -->
+  <g transform="translate(56, 248)">
+    <text x="0" y="0" fill="#e2e8f0" font-size="21" font-weight="600" class="bn-font-sans bn-role-1">
+      Electronics &amp; Communication Engineering Student
+    </text>
+    <text x="0" y="0" fill="#6ee7b7" font-size="21" font-weight="600" class="bn-font-sans bn-role-2">
+      PCB Layout Designer · Analog &amp; Digital Circuits
+    </text>
+    <text x="0" y="0" fill="#67e8f9" font-size="21" font-weight="600" class="bn-font-sans bn-role-3">
+      Embedded Systems · Microcontrollers &amp; Signal Craft
+    </text>
+    <text x="0" y="0" fill="#fde047" font-size="21" font-weight="600" class="bn-font-sans bn-role-4">
+      Fluent English Speaker · Technical Writer &amp; Presenter
+    </text>
+  </g>
+
+  <!-- Value Proposition Summary -->
+  <text x="56" y="292" fill="#94a3b8" font-size="15.5" class="bn-font-sans">
+    Designing clean schematics, etching custom PCBs &amp; debugging live waveforms.
+  </text>
+  <text x="56" y="316" fill="#94a3b8" font-size="15.5" class="bn-font-sans">
+    Bridging hands-on electronics mastery with clear, confident English communication.
+  </text>
+
+  <!-- Meta Pills -->
+  <g transform="translate(56, 344)" class="bn-font-mono" font-size="12">
+    <rect x="0" y="0" width="194" height="30" rx="8" fill="#091f2c" stroke="#1e40af" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="14" y="19" fill="#93c5fd">🏫 DSIT · Bengaluru</text>
+
+    <rect x="206" y="0" width="150" height="30" rx="8" fill="#091f2c" stroke="#0d9488" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="220" y="19" fill="#5eead4">📍 Native: Madhur</text>
+
+    <rect x="368" y="0" width="178" height="30" rx="8" fill="#091f2c" stroke="#d97706" stroke-opacity="0.7" stroke-width="1"/>
+    <text x="382" y="19" fill="#fcd34d">⚡ 2nd Year ECE</text>
+  </g>
+
+  <!-- Right Side: Digital Oscilloscope + Embedded Firmware Card -->
+  <g>
+    <rect x="662" y="42" width="498" height="388" rx="14" fill="url(#bn-card-grad)" stroke="#164e63" stroke-width="1.5"/>
+
+    <!-- Scope Top Bar -->
+    <rect x="662" y="42" width="498" height="38" rx="14" fill="#0a1c28"/>
+    <rect x="662" y="66" width="498" height="14" fill="#0a1c28"/>
+    <circle cx="684" cy="61" r="5" fill="#ef4444"/>
+    <circle cx="702" cy="61" r="5" fill="#f59e0b"/>
+    <circle cx="720" cy="61" r="5" fill="#10b981"/>
+    <text x="742" y="65" fill="#94a3b8" font-size="12" class="bn-font-mono">DSO-2026 // Oscilloscope &amp; Firmware</text>
+    <rect x="1082" y="51" width="60" height="20" rx="5" fill="#064e3b" stroke="#10b981" stroke-width="0.9"/>
+    <text x="1093" y="65" fill="#6ee7b7" font-size="10.5" font-weight="700" class="bn-font-mono">TRIG</text>
+
+    <!-- Oscilloscope Screen -->
+    <rect x="684" y="94" width="454" height="148" rx="8" fill="#030b12" stroke="#0e7490" stroke-width="1"/>
+    <!-- Scope Graticule Grid -->
+    <g stroke="#0e3a4a" stroke-width="0.7" opacity="0.8">
+      <line x1="684" y1="131" x2="1138" y2="131"/>
+      <line x1="684" y1="168" x2="1138" y2="168" stroke="#155e75" stroke-dasharray="3 3"/>
+      <line x1="684" y1="205" x2="1138" y2="205"/>
+      <line x1="775" y1="94" x2="775" y2="242"/>
+      <line x1="866" y1="94" x2="866" y2="242"/>
+      <line x1="957" y1="94" x2="957" y2="242"/>
+      <line x1="1048" y1="94" x2="1048" y2="242"/>
+    </g>
+
+    <!-- Animated Waveforms inside Scope Clip -->
+    <g clip-path="url(#bn-scope-clip)">
+      <g class="bn-wave">
+        <!-- CH1 Sine Wave (Emerald) -->
+        <path d="M 660 154 Q 690 108 720 154 T 780 154 T 840 154 T 900 154 T 960 154 T 1020 154 T 1080 154 T 1140 154 T 1200 154 T 1260 154"
+              fill="none" stroke="#34d399" stroke-width="2.4" filter="url(#bn-glow)"/>
+        <!-- CH2 PWM Square Wave (Amber) -->
+        <path d="M 660 212 L 690 212 L 690 182 L 732 182 L 732 212 L 780 212 L 780 182 L 822 182 L 822 212 L 870 212 L 870 182 L 912 182 L 912 212 L 960 212 L 960 182 L 1002 182 L 1002 212 L 1050 212 L 1050 182 L 1092 182 L 1092 212 L 1140 212 L 1140 182 L 1182 182 L 1182 212 L 1260 212"
+              fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.9"/>
+      </g>
+    </g>
+
+    <!-- Scope Telemetry Labels -->
+    <text x="694" y="112" fill="#34d399" font-size="10.5" class="bn-font-mono">CH1 3.3Vpp · 1.0kHz</text>
+    <text x="860" y="112" fill="#fbbf24" font-size="10.5" class="bn-font-mono">CH2 PWM · 65% DUTY</text>
+    <text x="1044" y="112" fill="#22d3ee" font-size="10.5" class="bn-font-mono">500us/div</text>
+
+    <!-- Embedded C / Hardware Profile Code Block -->
+    <g transform="translate(684, 258)" class="bn-font-mono" font-size="13">
+      <rect x="0" y="0" width="454" height="154" rx="8" fill="#050e16" stroke="#1e293b" stroke-width="1"/>
+      <text x="16" y="26" fill="#64748b">// profile_node.c — DSIT Bengaluru</text>
+      <text x="16" y="49">
+        <tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#38bdf8">ece_engineer</tspan><tspan fill="#e2e8f0"> = {</tspan>
+      </text>
+      <text x="32" y="72">
+        <tspan fill="#7dd3fc">campus</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#6ee7b7">"DSIT, Bengaluru (2nd Yr)"</tspan><tspan fill="#94a3b8">,</tspan>
+      </text>
+      <text x="32" y="95">
+        <tspan fill="#7dd3fc">roots</tspan><tspan fill="#94a3b8">:  </tspan><tspan fill="#fde047">"Madhur"</tspan><tspan fill="#94a3b8">,</tspan>
+      </text>
+      <text x="32" y="118">
+        <tspan fill="#7dd3fc">craft</tspan><tspan fill="#94a3b8">:  </tspan><tspan fill="#6ee7b7">"PCB · Circuits · Embedded"</tspan><tspan fill="#94a3b8">,</tspan>
+      </text>
+      <text x="32" y="141">
+        <tspan fill="#7dd3fc">voice</tspan><tspan fill="#94a3b8">:  </tspan><tspan fill="#f472b6">"Fluent English &amp; Tech Docs"</tspan>
+      </text>
+      <text x="16" y="141" fill="#e2e8f0" opacity="0">}</text>
+      <rect x="414" y="128" width="9" height="16" fill="#22d3ee" class="bn-cursor"/>
+    </g>
+  </g>
+
+  <!-- Holographic Logic-Analyzer Scanline Sweep -->
+  <rect x="0" y="0" width="1200" height="36" fill="url(#bn-scan-grad)" class="bn-scan" pointer-events="none"/>
+</svg>
