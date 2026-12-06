@@ -27,9 +27,9 @@
 ### ⚡ About Me — Voltage, Logic & Voice
 
 > **2nd Year B.E. Electronics & Communication Engineering (ECE)**  
-> **Dayananda Sagar Institute of Technology (DSIT), Bengaluru** · **Native of Madhur**
+> **Don Bosco Institute Of Technology, Bengaluru** · **Native of Maddur**
 
-Hi, I'm **Lakhitha**! From my roots in **Madhur** to studying engineering in **Bengaluru**, I've always been fascinated by how invisible electrical signals turn into smart, reliable hardware.
+Hi, I'm **Lakhitha**! From my roots in **Maddur** to studying engineering in **Bengaluru**, I've always been fascinated by how invisible electrical signals turn into smart, reliable hardware.
 
 - 🔌 **What I'm Best At:** I am very strong in **core electronics** — reading complex circuit schematics, designing clean **PCB layouts**, analyzing **analog & digital circuits**, and troubleshooting hardware builds on a breadboard or oscilloscope.
 - 🗣️ **Communication & English:** I am openly fluent and confident in **English** — I love writing crisp technical documentation, explaining circuit architectures clearly, anchoring project demos, and collaborating across multidisciplinary teams.
